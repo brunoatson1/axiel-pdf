@@ -44,6 +44,28 @@ Recursos como OCR, renomeacao inteligente, deteccao de duplicidade e analise tex
 - Visualizacao ampliada com zoom
 - Tela inicial institucional e secao sobre
 
+## Screenshots
+
+### 1. Tela inicial
+
+![Tela inicial do Axiel PDF](assets/screenshots/01-tela-inicial.jpeg)
+
+### 2. Estado vazio da aplicacao
+
+![Estado vazio da interface](assets/screenshots/02-estado-vazio.jpeg)
+
+### 3. Lista carregada com preview lateral
+
+![Lista de PDFs com preview](assets/screenshots/03-lista-com-preview.jpeg)
+
+### 4. Preview ampliado com zoom
+
+![Preview ampliado do documento](assets/screenshots/04-preview-ampliado.jpeg)
+
+### 5. Modal de funcionalidade planejada
+
+![Modal de recurso planejado](assets/screenshots/05-funcionalidade-planejada.jpeg)
+
 ## Recursos em evolucao
 
 Os itens abaixo fazem parte da evolucao planejada do projeto:
