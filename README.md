@@ -60,7 +60,7 @@ Recursos como OCR, renomeacao inteligente, deteccao de duplicidade e analise tex
 
 ### 4. Preview ampliado com zoom
 
-![Preview ampliado do documento](assets/screenshots/04-preview-ampliado.jpeg)
+![Preview ampliado do documento](assets/screenshots/04-preview-ampliado.png)
 
 ### 5. Modal de funcionalidade planejada
 
