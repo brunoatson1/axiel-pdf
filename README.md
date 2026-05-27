@@ -64,7 +64,7 @@ Recursos como OCR, renomeacao inteligente, deteccao de duplicidade e analise tex
 
 ### 5. Modal de funcionalidade planejada
 
-![Modal de recurso planejado](assets/screenshots/05-funcionalidade-planejada.jpeg)
+![Modal de recurso planejado](assets/screenshots/05-funcionalidade-planejada.png)
 
 ## Recursos em evolucao
 
