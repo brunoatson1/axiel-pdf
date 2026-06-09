@@ -2,7 +2,7 @@
   <img src="assets/axiel_pdf_banner.png" alt="Axiel PDF" width="100%">
 </p>
 
-# Axiel PDF v1.0.2
+# Axiel PDF v1.0.4
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/PyQt6-Desktop-41CD52?style=flat-square&logo=qt&logoColor=white)
@@ -14,17 +14,18 @@
 
 Aplicativo desktop para unir, organizar e visualizar arquivos PDF com foco em fluxos documentais reais.
 
-[Recursos atuais](#recursos-atuais) • [Destaques da versao atual](#destaques-da-versao-atual) • [Instalacao](#instalacao) • [Documentacao](#documentacao) • [Privacidade](#privacidade)
+[Recursos atuais](#recursos-atuais) • [Destaques da versao atual](#destaques-da-versao-atual) • [Atualizacao 2026-06-09](#atualizacao-2026-06-09) • [Instalacao](#instalacao) • [Documentacao](#documentacao)
 
 ---
 
 ## Destaques da versao atual
 
-- ✅ Uniao local de PDFs pela interface desktop
-- ✅ Organizacao de arquivos com reordenacao por botoes
-- ✅ Pre-visualizacao da primeira pagina antes do merge
-- ✅ Visualizacao ampliada com zoom
-- ✅ Fluxo local sem dependencia de servico web
+- Uniao local de PDFs pela interface desktop
+- Organizacao de arquivos com reordenacao por botoes
+- Pre-visualizacao da primeira pagina antes do merge
+- Visualizacao ampliada com zoom
+- Tela inicial com fundo animado e transicoes suaves
+- Fluxo local sem dependencia de servico web
 
 ## Sobre o projeto
 
@@ -43,6 +44,19 @@ Recursos como OCR, renomeacao inteligente, deteccao de duplicidade e analise tex
 - Pre-visualizacao da primeira pagina
 - Visualizacao ampliada com zoom
 - Tela inicial institucional e secao sobre
+
+## Atualizacao 2026-06-09
+
+Esta pasta local em `E:\pdf\pdf_merger` esta sendo promovida como a nova base oficial do repositorio.
+
+Comparado ao estado antigo publicado no GitHub, esta atualizacao consolida:
+
+- versao publica da aplicacao elevada para `1.0.4`
+- tela inicial com fundo animado em estilo rede neural
+- transicoes de opacidade para logo, subtitulo e botao de entrada
+- documentacao expandida com `CHANGELOG.md`, `AUDITORIA.md` e `AGENTS.md`
+- revisao do README, roadmap, contribuicao e seguranca para uma apresentacao mais forte no GitHub
+- reorganizacao dos screenshots mais recentes usados na vitrine do projeto
 
 ## Screenshots
 
@@ -95,11 +109,11 @@ Tambem pode servir como base para fluxos maiores de organizacao documental, OCR 
 
 A Axiel pode desenvolver customizacoes, integracoes e automacoes documentais a partir desta base, conforme a necessidade de cada empresa ou profissional.
 
-Para projetos comerciais, customizacoes ou parcerias, utilize o canal oficial informado no perfil da Axiel no GitHub.
+Repositorio oficial desta publicacao: `https://github.com/brunoatson1/axiel-pdf`.
 
 ## Status
 
-Versao atual da aplicacao: `1.0.2`
+Versao atual da aplicacao: `1.0.4`
 
 - funcional para o fluxo principal de uniao de PDFs
 - interface desktop pronta para uso local
@@ -140,7 +154,7 @@ O executavel e criado em `dist/`.
 - [ROADMAP.md](ROADMAP.md) - direcao planejada do produto
 - [CONTRIBUTING.md](CONTRIBUTING.md) - contribuicoes e padroes basicos
 - [SECURITY.md](SECURITY.md) - reporte responsavel de problemas
-- [AUDITORIA.md](AUDITORIA.md) - contexto tecnico e operacional do projeto
+- [AUDITORIA.md](AUDITORIA.md) - contexto tecnico e comparativo desta atualizacao
 
 ## Estrutura do projeto
 
@@ -158,11 +172,11 @@ assets/        imagens e icones
 
 O Axiel PDF trabalha com arquivos locais. Sempre revise logs, capturas de tela e exemplos antes de publicar qualquer material que possa expor caminhos, documentos ou dados pessoais.
 
-## Sobre a Axiel
+## Publicacao
 
-A Axiel cria ferramentas praticas, automacoes inteligentes e solucoes personalizadas para empresas e profissionais que precisam otimizar processos, organizar documentos, automatizar tarefas e aplicar IA no dia a dia.
+Esta versao publicada no GitHub deve subir no perfil `brunoatson1`.
 
-**Ferramentas, automacoes e solucoes com IA para fluxos reais de trabalho.**
+Projeto mantido por Bruno Atson.
 
 ## Licenca
 

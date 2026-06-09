@@ -1,4 +1,4 @@
-"""Dialog de visualizacao ampliada de PDF."""
+"""Dialog de visualização ampliada de PDF."""
 from PyQt6.QtCore import Qt
 from PyQt6.QtWidgets import (
     QDialog, QHBoxLayout, QLabel, QPushButton, QScrollArea, QVBoxLayout, QWidget
@@ -127,13 +127,13 @@ class PdfPreviewDialog(QDialog):
     def _render_page(self):
         pixmap = render_page(self._pdf_path, self._page_index, self._zoom)
         if not pixmap or pixmap.isNull():
-            self.info_label.setText("Falha ao renderizar a pagina.")
+            self.info_label.setText("Falha ao renderizar a página.")
             return
 
         self.page_label.setPixmap(pixmap)
         self.page_label.resize(pixmap.size())
         self.page_frame.setFixedSize(pixmap.size())
-        self.info_label.setText(f"Pagina 1  |  Zoom {int(self._zoom * 100)}%")
+        self.info_label.setText(f"Página 1  |  Zoom {int(self._zoom * 100)}%")
 
     def _zoom_in(self):
         self._zoom = min(self._zoom + 0.2, 3.0)

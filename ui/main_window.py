@@ -142,7 +142,7 @@ class MainWindow(QMainWindow):
         sep.setStyleSheet(f"color: {TEXT3};")
         layout.addWidget(sep)
 
-        self.lbl_pages = QLabel("0 paginas totais")
+        self.lbl_pages = QLabel("0 páginas totais")
         self.lbl_pages.setStyleSheet(f"color: {TEXT3}; font-size: 12px;")
         layout.addWidget(self.lbl_pages)
 
@@ -221,7 +221,7 @@ class MainWindow(QMainWindow):
 
         layout.addStretch()
 
-        self.footer_label = QLabel("Axiel PDF © 2026 Axiel. Open source under GPLv3.")
+        self.footer_label = QLabel("Axiel PDF © 2026 Bruno Atson. Open source under GPLv3.")
         self.footer_label.setStyleSheet(f"color: {TEXT3}; font-size: 10px;")
         layout.addWidget(self.footer_label)
 
@@ -268,7 +268,7 @@ class MainWindow(QMainWindow):
 
         provider_credentials = read_provider_credentials(feature.api_key_env, feature.api_token_env)
         configured = bool(provider_credentials.api_key or provider_credentials.api_token)
-        credentials = "\n".join(credential_lines) if credential_lines else "Credenciais: nao aplicavel nesta etapa"
+        credentials = "\n".join(credential_lines) if credential_lines else "Credenciais: não aplicável nesta etapa"
         capabilities = "\n".join(f"- {item}" for item in feature.capabilities)
 
         QMessageBox.information(
@@ -277,13 +277,13 @@ class MainWindow(QMainWindow):
             (
                 "Funcionalidade planejada.\n\n"
                 f"{credentials}\n"
-                f"Configurado no ambiente: {'sim' if configured else 'nao'}\n\n"
+                f"Configurado no ambiente: {'sim' if configured else 'não'}\n\n"
                 f"Preparado para:\n{capabilities}"
             ),
         )
 
     def _show_about(self):
-        github_url = "https://github.com/axielhq/axiel-pdf"
+        github_url = "https://github.com/brunoatson1/axiel-pdf"
         msg = QMessageBox(self)
         msg.setWindowTitle(f"Sobre {APP_NAME}")
         msg.setIconPixmap(
@@ -296,11 +296,11 @@ class MainWindow(QMainWindow):
         )
         msg.setText(APP_NAME)
         msg.setInformativeText(
-            "Automacao de PDFs com inteligencia artificial para fluxos de trabalho "
+            "Automação de PDFs com inteligência artificial para fluxos de trabalho "
             "de documentos de alto volume.\n\n"
-            "Criado pela Axiel.\n"
-            "Codigo aberto sob a Licenca Publica Geral GNU v3.0.\n\n"
-            f"Versao: {APP_VERSION}\n"
+            "Criado por Bruno Atson.\n"
+            "Código aberto sob a Licença Pública Geral GNU v3.0.\n\n"
+            f"Versão: {APP_VERSION}\n"
             f"GitHub: {github_url}"
         )
         github_button = msg.addButton("GitHub", QMessageBox.ButtonRole.ActionRole)
@@ -402,7 +402,7 @@ class MainWindow(QMainWindow):
             QMessageBox.critical(
                 self,
                 "Erro",
-                "Falha ao combinar os PDFs. Verifique se os arquivos estao acessiveis.",
+                "Falha ao combinar os PDFs. Verifique se os arquivos estão acessíveis.",
             )
 
     def _open_file(self, output_path: str):
@@ -434,4 +434,4 @@ class MainWindow(QMainWindow):
         total_files = len(self.pdf_list.items)
         total_pages = sum(item.page_count for item in self.pdf_list.items)
         self.lbl_count.setText(f"{total_files} arquivo{'s' if total_files != 1 else ''}")
-        self.lbl_pages.setText(f"{total_pages} pagina{'s' if total_pages != 1 else ''} totais")
+        self.lbl_pages.setText(f"{total_pages} página{'s' if total_pages != 1 else ''} totais")

@@ -38,7 +38,7 @@ class PreviewPanel(QWidget):
         header_layout.setContentsMargins(14, 0, 14, 0)
         header_layout.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
-        title = QLabel("Pre-visualizacao")
+        title = QLabel("Pré-visualização")
         title.setStyleSheet(f"color: {TEXT2}; font-size: 12px; font-weight: 500;")
         header_layout.addWidget(title)
         layout.addWidget(header)
@@ -145,7 +145,7 @@ class PreviewPanel(QWidget):
         self._worker.start()
 
         self.info_name.setText(item.display_name)
-        self.info_pages.setText(f"Paginas: {item.page_count}")
+        self.info_pages.setText(f"Páginas: {item.page_count}")
         self.info_size.setText(f"Tamanho: {item.file_size}")
 
     def _on_thumbnail(self, path: str, pixmap):

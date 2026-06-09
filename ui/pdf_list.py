@@ -130,7 +130,7 @@ class PdfRowWidget(QWidget):
         self.name_edit.returnPressed.connect(self._finish_edit)
         self.name_edit.editingFinished.connect(self._finish_edit)
 
-        self.meta = QLabel(f"{self.pdf_item.page_count} pag  |  {self.pdf_item.file_size}")
+        self.meta = QLabel(f"{self.pdf_item.page_count} pág  |  {self.pdf_item.file_size}")
         self.meta.setStyleSheet(f"background: transparent; border: none; color: {TEXT2}; font-size: 11px;")
         self.meta.setAlignment(Qt.AlignmentFlag.AlignVCenter | Qt.AlignmentFlag.AlignLeft)
 
@@ -291,7 +291,7 @@ class PdfListWidget(QWidget):
         btn_up.clicked.connect(self._move_up)
         btn_dn = self._ctrl_btn("Descer", "Mover para baixo")
         btn_dn.clicked.connect(self._move_down)
-        btn_top = self._ctrl_btn("Inicio", "Mover para o inicio")
+        btn_top = self._ctrl_btn("Início", "Mover para o início")
         btn_top.clicked.connect(self._move_top)
         btn_bot = self._ctrl_btn("Final", "Mover para o final")
         btn_bot.clicked.connect(self._move_bottom)
@@ -386,7 +386,7 @@ class PdfListWidget(QWidget):
         title.setAlignment(Qt.AlignmentFlag.AlignCenter)
         title.setStyleSheet(f"color: {TEXT}; font-size: 15px; font-weight: 600; border: none;")
 
-        sub = QLabel("ou use o botao Adicionar acima")
+        sub = QLabel("ou use o botão Adicionar acima")
         sub.setAlignment(Qt.AlignmentFlag.AlignCenter)
         sub.setStyleSheet(f"color: {TEXT3}; font-size: 12px; border: none;")
 

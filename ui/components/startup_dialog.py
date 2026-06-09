@@ -1,10 +1,18 @@
 """Tela inicial do aplicativo."""
-from PyQt6.QtCore import Qt
+from PyQt6.QtCore import QEasingCurve, QPropertyAnimation, Qt
 from PyQt6.QtGui import QPixmap
-from PyQt6.QtWidgets import QDialog, QLabel, QPushButton, QVBoxLayout
+from PyQt6.QtWidgets import (
+    QDialog,
+    QGraphicsOpacityEffect,
+    QLabel,
+    QPushButton,
+    QVBoxLayout,
+    QWidget,
+)
 
 from app.paths import resource_path
 from app.version import APP_NAME
+from ui.components.neural_background import NeuralBackgroundWidget
 
 
 BG = "#000000"
@@ -19,6 +27,7 @@ class StartupDialog(QDialog):
         self.setWindowTitle(APP_NAME)
         self.setModal(True)
         self.setFixedSize(760, 520)
+        self._animations = []
         self._setup_ui()
 
     def _setup_ui(self):
@@ -32,18 +41,26 @@ class StartupDialog(QDialog):
             }}
         """)
 
-        layout = QVBoxLayout(self)
+        self.background = NeuralBackgroundWidget(self)
+        self.background.setGeometry(self.rect())
+        self.background.lower()
+
+        self.content = QWidget(self)
+        self.content.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
+        self.content.setGeometry(self.rect())
+
+        layout = QVBoxLayout(self.content)
         layout.setContentsMargins(42, 42, 42, 34)
         layout.setSpacing(18)
         layout.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         layout.addStretch()
 
-        logo = QLabel()
-        logo.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.logo = QLabel()
+        self.logo.setAlignment(Qt.AlignmentFlag.AlignCenter)
         pixmap = QPixmap(resource_path("assets/axiel_pdf_logo.png"))
         if not pixmap.isNull():
-            logo.setPixmap(
+            self.logo.setPixmap(
                 pixmap.scaled(
                     560,
                     320,
@@ -52,22 +69,22 @@ class StartupDialog(QDialog):
                 )
             )
         else:
-            logo.setText(APP_NAME)
-            logo.setStyleSheet(f"color: {TEXT}; font-size: 34px; font-weight: 700;")
-        layout.addWidget(logo, alignment=Qt.AlignmentFlag.AlignCenter)
+            self.logo.setText(APP_NAME)
+            self.logo.setStyleSheet(f"color: {TEXT}; font-size: 34px; font-weight: 700;")
+        layout.addWidget(self.logo, alignment=Qt.AlignmentFlag.AlignCenter)
 
-        subtitle = QLabel("Automacao de PDFs com inteligencia artificial")
-        subtitle.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        subtitle.setStyleSheet(f"color: {TEXT2}; font-size: 14px;")
-        layout.addWidget(subtitle)
+        self.subtitle = QLabel("Automação de PDFs com inteligência artificial")
+        self.subtitle.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.subtitle.setStyleSheet(f"color: {TEXT2}; font-size: 14px;")
+        layout.addWidget(self.subtitle)
 
         layout.addStretch()
 
-        btn = QPushButton("Entrar")
-        btn.setFixedSize(150, 38)
-        btn.setCursor(Qt.CursorShape.PointingHandCursor)
-        btn.clicked.connect(self.accept)
-        btn.setStyleSheet(f"""
+        self.enter_button = QPushButton("Entrar")
+        self.enter_button.setFixedSize(150, 38)
+        self.enter_button.setCursor(Qt.CursorShape.PointingHandCursor)
+        self.enter_button.clicked.connect(self.accept)
+        self.enter_button.setStyleSheet(f"""
             QPushButton {{
                 background: {ACCENT};
                 color: white;
@@ -80,4 +97,29 @@ class StartupDialog(QDialog):
                 background: #2f86ff;
             }}
         """)
-        layout.addWidget(btn, alignment=Qt.AlignmentFlag.AlignCenter)
+        layout.addWidget(self.enter_button, alignment=Qt.AlignmentFlag.AlignCenter)
+
+        self._setup_animations()
+
+    def resizeEvent(self, event):
+        self.background.setGeometry(self.rect())
+        self.content.setGeometry(self.rect())
+        super().resizeEvent(event)
+
+    def _setup_animations(self):
+        for widget, duration in (
+            (self.logo, 900),
+            (self.subtitle, 1150),
+            (self.enter_button, 1400),
+        ):
+            effect = QGraphicsOpacityEffect(widget)
+            effect.setOpacity(0.0)
+            widget.setGraphicsEffect(effect)
+
+            animation = QPropertyAnimation(effect, b"opacity", self)
+            animation.setDuration(duration)
+            animation.setStartValue(0.0)
+            animation.setEndValue(1.0)
+            animation.setEasingCurve(QEasingCurve.Type.InOutCubic)
+            animation.start()
+            self._animations.append(animation)
