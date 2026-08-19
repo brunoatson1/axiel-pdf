@@ -14,7 +14,7 @@
 
 Aplicativo desktop para unir, organizar e visualizar arquivos PDF com foco em fluxos documentais reais.
 
-[Recursos atuais](#recursos-atuais) • [Destaques da versao atual](#destaques-da-versao-atual) • [Atualizacao 2026-06-09](#atualizacao-2026-06-09) • [Instalacao](#instalacao) • [Documentacao](#documentacao)
+[Recursos atuais](#recursos-atuais) • [Destaques da versao atual](#destaques-da-versao-atual) • [Instalacao](#instalacao) • [Documentacao](#documentacao)
 
 ---
 
@@ -44,19 +44,6 @@ Recursos como OCR, renomeacao inteligente, deteccao de duplicidade e analise tex
 - Pre-visualizacao da primeira pagina
 - Visualizacao ampliada com zoom
 - Tela inicial institucional e secao sobre
-
-## Atualizacao 2026-06-09
-
-Esta pasta local em `E:\pdf\pdf_merger` esta sendo promovida como a nova base oficial do repositorio.
-
-Comparado ao estado antigo publicado no GitHub, esta atualizacao consolida:
-
-- versao publica da aplicacao elevada para `1.0.4`
-- tela inicial com fundo animado em estilo rede neural
-- transicoes de opacidade para logo, subtitulo e botao de entrada
-- documentacao expandida com `CHANGELOG.md`, `AUDITORIA.md` e `AGENTS.md`
-- revisao do README, roadmap, contribuicao e seguranca para uma apresentacao mais forte no GitHub
-- reorganizacao dos screenshots mais recentes usados na vitrine do projeto
 
 ## Screenshots
 
@@ -108,8 +95,6 @@ Tambem pode servir como base para fluxos maiores de organizacao documental, OCR 
 ## Solucoes sob demanda
 
 A Axiel pode desenvolver customizacoes, integracoes e automacoes documentais a partir desta base, conforme a necessidade de cada empresa ou profissional.
-
-Repositorio oficial desta publicacao: `https://github.com/brunoatson1/axiel-pdf`.
 
 ## Status
 
@@ -172,12 +157,8 @@ assets/        imagens e icones
 
 O Axiel PDF trabalha com arquivos locais. Sempre revise logs, capturas de tela e exemplos antes de publicar qualquer material que possa expor caminhos, documentos ou dados pessoais.
 
-## Publicacao
-
-Esta versao publicada no GitHub deve subir no perfil `brunoatson1`.
-
-Projeto mantido por Bruno Atson.
-
 ## Licenca
 
 Este projeto usa a GNU General Public License v3.0. Consulte `LICENSE` para os termos completos.
+
+Projeto mantido por Bruno Atson.
